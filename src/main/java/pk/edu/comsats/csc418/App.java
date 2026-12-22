@@ -29,6 +29,24 @@ public class App {
         server.createContext("/divide", ex -> calc(ex, "divide"));
         server.createContext("/metrics", App::metrics);
         // TODO (R1): add the /score endpoint with your personal formula
+        
+server.createContext("/score", ex -> {
+    try {
+        Map<String, String> q =
+                query(ex.getRequestURI().getRawQuery());
+
+        int a = Integer.parseInt(q.get("a"));
+        int b = Integer.parseInt(q.get("b"));
+
+        int score = (a + b) * 2;
+
+        send(ex, "/score", 200, score + "\n");
+
+    } catch (RuntimeException e) {
+        send(ex, "/score", 400,
+                "Error: " + e.getMessage() + "\n");
+    }
+});
 
         server.start();
         System.out.println("ShopCalc running on port 8080");
