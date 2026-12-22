@@ -25,7 +25,7 @@ jobs:
           cache: maven
 
       - name: Run Maven tests
-        run: mvn -B test
+        run: mvn -B package
 
       - name: Set up QEMU
         uses: docker/setup-qemu-action@v3
