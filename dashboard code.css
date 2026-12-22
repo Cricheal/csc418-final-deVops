@@ -1,0 +1,294 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f6f8fa;
+  color: #24292f;
+}
+
+/* top bar */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  padding: 10px 20px;
+  border-bottom: 1px solid #d0d7de;
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #f6f8fa;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  padding: 6px 12px;
+  width: 250px;
+  color: #656d76;
+  font-size: 14px;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #a1122d;
+}
+
+/* layout */
+.layout {
+  display: flex;
+  padding: 25px 20px;
+  gap: 25px;
+}
+
+/* sidebar */
+.sidebar {
+  width: 280px;
+}
+
+.user-name {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.new-btn {
+  background-color: #0969da;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.find-repo {
+  width: 100%;
+  padding: 6px 10px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 13px;
+}
+
+.repo-list {
+  list-style: none;
+}
+
+.repo-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  font-size: 14px;
+  color: #0969da;
+  cursor: pointer;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot-red { background-color: #cf222e; }
+.dot-green { background-color: #2da44e; }
+.dot-blue { background-color: #218bff; }
+
+.show-more {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #656d76;
+  cursor: pointer;
+}
+
+/* main content */
+.main {
+  flex: 1;
+}
+
+.main h1 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.ask-box {
+  background-color: white;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 20px;
+}
+
+.ask-input {
+  color: #656d76;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.ask-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pill-btn {
+  border: 1px solid #d0d7de;
+  background-color: white;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.action-buttons .pill-btn {
+  padding: 10px 16px;
+}
+
+.feed-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0 10px 0;
+}
+
+.feed-header h2 {
+  font-size: 16px;
+}
+
+.feed-card {
+  background-color: white;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.feed-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.feed-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #444;
+}
+
+.feed-text .name {
+  font-weight: bold;
+}
+
+.feed-time {
+  font-size: 12px;
+  color: #656d76;
+}
+
+.repo-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.repo-box-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: bold;
+}
+
+.star-btn {
+  background-color: white;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* right column */
+.right-col {
+  width: 280px;
+}
+
+.right-col h3 {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.changelog-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.changelog-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #8b5cf6;
+  margin-top: 6px;
+}
+
+.changelog-item .c-time {
+  font-size: 12px;
+  color: #656d76;
+  margin-bottom: 4px;
+}
+
+.changelog-item .c-title {
+  font-size: 14px;
+  color: #0969da;
+}
+
+.view-link {
+  font-size: 14px;
+  color: #0969da;
+  cursor: pointer;
+}
