@@ -1,0 +1,27 @@
+
+---
+- name: Configure Web Server
+  hosts: all
+  become: yes
+
+  vars:
+    app_name: My DevOps Project
+    server_message: Welcome to My Project
+
+  tasks:
+    - name: Install Nginx
+      apt:
+        name: nginx
+        state: present
+        update_cache: yes
+
+    - name: Copy website template
+      template:
+        src: templates/index.html.j2
+        dest: /var/www/html/index.html
+
+    - name: Start Nginx service
+      service:
+        name: nginx
+        state: started
+        enabled: yes
